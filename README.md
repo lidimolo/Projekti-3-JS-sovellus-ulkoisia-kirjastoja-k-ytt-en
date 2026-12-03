@@ -57,7 +57,7 @@ Sovellus tarvitsee internetyhteyden ja toimivan API-avaimen.
 
 ## Kuvakaappaukset
 
-![Kuvakaappaus sovelluksesta](screenshot.png)
+![Screenshot.png](Screenshot.png)
 
 ## Tunnetut virheet / puutteet
 
